@@ -1,3 +1,5 @@
+![Banner](https://techwithzakir.github.io/Reckon-HRMS/banner.svg)
+
 # Reckon HRMS: compact HR and payroll for small businesses
 
 Reckon HRMS is a company-wise HR and payroll product from Reckon Technologies Ltd. It is designed for small businesses that want employee records, attendance, leave and payroll in one simple workspace, delivered as a subscription through [ReckonERP](https://app.reckon.tech).
